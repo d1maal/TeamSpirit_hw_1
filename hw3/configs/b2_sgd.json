@@ -1,0 +1,20 @@
+{
+  "seed": 42,
+  "validation_fraction": 0.15,
+  "size": 256,
+  "batch": 48,
+  "epochs": 20,
+  "workers": 6,
+  "lr": 0.01,
+  "head_lr": 0.05,
+  "weight_decay": 0.0001,
+  "label_smoothing": 0.05,
+  "models": [
+    {
+      "name": "b2_sgd",
+      "flip": false
+    }
+  ],
+  "optimizer": "SGD",
+  "momentum": 0.9
+}

@@ -1,0 +1,19 @@
+{
+  "seed": 42,
+  "validation_fraction": 0.15,
+  "size": 256,
+  "batch": 48,
+  "epochs": 20,
+  "workers": 6,
+  "lr": 0.0003,
+  "head_lr": 0.0015,
+  "weight_decay": 0.01,
+  "label_smoothing": 0.05,
+  "models": [
+    {
+      "name": "resnet34",
+      "flip": false
+    }
+  ],
+  "optimizer": "AdamW"
+}

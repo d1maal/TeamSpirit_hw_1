@@ -1,0 +1,7 @@
+data/
+__pycache__/
+.env
+.kaggle/
+runs/
+*.npz
+.DS_Store
